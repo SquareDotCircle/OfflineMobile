@@ -1,0 +1,59 @@
+# RAG Mobile App - Development Guidelines
+
+## Project Structure
+This is a React Native application with on-device LLM and RAG capabilities.
+
+## Key Technologies
+- React Native 0.76.3 (bare workflow)
+- TypeScript
+- MobX for state management
+- WatermelonDB for persistence
+- llama.rn for on-device LLM
+- React Native Paper for UI
+
+## Code Style
+- Use TypeScript for all new files
+- Follow React hooks patterns
+- Use MobX observers for reactive components
+- Prefer functional components over class components
+
+## State Management
+- Use MobX stores in src/store/
+- Make stores observable with makeAutoObservable()
+- Persist important state with mobx-persist-store
+
+## Database
+- WatermelonDB for app data (chat sessions, messages)
+- SQLite for Wikipedia articles (read-only)
+- Always use transactions for batch operations
+
+## RAG Implementation
+- BM25 for keyword-based pre-filtering
+- Semantic search for reranking (when embeddings available)
+- Hybrid scoring combines both approaches
+- Context assembly formats articles for LLM
+
+## Performance Considerations
+- RAG retrieval should complete in <500ms
+- Use batch updates for streaming messages
+- Lazy-load Wikipedia embeddings
+- Cache frequently used articles
+
+## Testing
+- Test RAG retrieval quality
+- Measure inference speed (tokens/second)
+- Validate on physical Android devices
+- Check memory usage with large models
+
+## Common Patterns
+- Observer pattern for UI updates
+- Async/await for all database operations
+- Error boundaries for stability
+- Loading states for better UX
+
+## Android Specific
+- Large assets (models, database) excluded from compression
+- APK splits for different architectures
+- Heap size increased to 4GB for builds
+- Target SDK 35, min SDK 24
+

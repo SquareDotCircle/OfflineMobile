@@ -1,0 +1,61 @@
+{
+  "totalFiles": 3,
+  "totalSize": 35741,
+  "categories": {
+    "survival": {
+      "count": 0,
+      "target": 15,
+      "size": 0,
+      "priority": "critical",
+      "files": []
+    },
+    "medical": {
+      "count": 2,
+      "target": 15,
+      "size": 0,
+      "priority": "critical",
+      "files": [
+        "Where_There_Is_No_Dentist.pdf",
+        "Where_There_Is_No_Doctor.pdf"
+      ]
+    },
+    "food-production": {
+      "count": 0,
+      "target": 12,
+      "size": 0,
+      "priority": "high",
+      "files": []
+    },
+    "technical": {
+      "count": 0,
+      "target": 10,
+      "size": 0,
+      "priority": "medium",
+      "files": []
+    },
+    "security": {
+      "count": 0,
+      "target": 8,
+      "size": 0,
+      "priority": "high",
+      "files": []
+    },
+    "communication": {
+      "count": 1,
+      "target": 5,
+      "size": 35741,
+      "priority": "high",
+      "files": [
+        "ARRL_Ham_Radio_License_Manual.pdf"
+      ]
+    },
+    "reference-skills": {
+      "count": 0,
+      "target": 10,
+      "size": 0,
+      "priority": "medium",
+      "files": []
+    }
+  },
+  "timestamp": "2025-10-22T19:25:36.658Z"
+}

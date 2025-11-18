@@ -1,0 +1,97 @@
+{
+  "downloadDate": "2025-10-22T18:48:26.204Z",
+  "summary": {
+    "totalSuccess": 8,
+    "totalFailed": 6,
+    "totalSkipped": 1
+  },
+  "categories": {
+    "survival": {
+      "success": [
+        "SH_21-76_Ranger_Handbook.pdf",
+        "FM_3-25.26_Map_Reading_Navigation.pdf"
+      ],
+      "failed": [
+        {
+          "name": "FM_21-76_US_Army_Survival_Manual.pdf",
+          "error": "getaddrinfo ENOTFOUND www.armystudyguide.com",
+          "url": "https://www.armystudyguide.com/content/Prep_For_Basic_Training/Prep_for_basic_survival/fm-2176-us-army-survival-man.pdf"
+        }
+      ],
+      "skipped": []
+    },
+    "medical": {
+      "success": [
+        "FM_4-25.11_First_Aid.pdf"
+      ],
+      "failed": [
+        {
+          "name": "Emergency_War_Surgery_Handbook.pdf",
+          "error": "getaddrinfo ENOTFOUND www.cs.amedd.army.mil",
+          "url": "https://www.cs.amedd.army.mil/borden/FileDownloadpublic.aspx?docid=693a4f97-53f0-4b01-8e96-6e6c75e8c5d0"
+        }
+      ],
+      "skipped": []
+    },
+    "food-production": {
+      "success": [],
+      "failed": [
+        {
+          "name": "Victory_Garden_Manual.pdf",
+          "error": "Failed to download: 404 Not Found",
+          "url": "https://archive.org/download/VictoryGardenManual/Victory_Garden_Manual.pdf"
+        }
+      ],
+      "skipped": [
+        "USDA_Complete_Guide_Home_Canning.pdf"
+      ]
+    },
+    "technical": {
+      "success": [
+        "FM_5-125_Rigging_Techniques.pdf"
+      ],
+      "failed": [
+        {
+          "name": "TM_31-200-1_Unconventional_Warfare_Devices.pdf",
+          "error": "Failed to download: 404 Not Found",
+          "url": "https://archive.org/download/TM31-200-1UnconventionalWarfareDevicesAndTechniques/TM31-200-1%20Unconventional%20Warfare%20Devices%20and%20Techniques.pdf"
+        }
+      ],
+      "skipped": []
+    },
+    "security": {
+      "success": [
+        "FM_3-22_Army_Marksmanship.pdf"
+      ],
+      "failed": [
+        {
+          "name": "FM_7-8_Infantry_Platoon_Tactics.pdf",
+          "error": "Failed to download: 404 Not Found",
+          "url": "https://archive.org/download/fm7-8/fm7-8.pdf"
+        }
+      ],
+      "skipped": []
+    },
+    "communication": {
+      "success": [
+        "FM_6-02.53_Radio_Operations.pdf",
+        "ARRL_Ham_Radio_License_Manual.pdf"
+      ],
+      "failed": [],
+      "skipped": []
+    },
+    "reference-skills": {
+      "success": [
+        "FM_5-103_Survivability.pdf"
+      ],
+      "failed": [
+        {
+          "name": "Boy_Scout_Handbook_1911.pdf",
+          "error": "Failed to download: 404 Not Found",
+          "url": "https://archive.org/download/boyscouthandbook00boysuoft/boyscouthandbook00boysuoft.pdf"
+        }
+      ],
+      "skipped": []
+    }
+  }
+}
