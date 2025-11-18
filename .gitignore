@@ -1,0 +1,91 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+.expo/
+.expo-shared/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+local.properties
+.gradle/
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# iOS
+Pods/
+*.xcworkspace/!default.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+gradle/
+*.log
+*.bin
+
+# VS Code
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+*.swp
+*.swo
+*~
+.tmp/
+temp/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.cache/
+*.orig
+*.rej
+
+# Large model files (optional - comment out if you want to include models)
+*.gguf
+*.bin
+*.model
+
+# Distribution builds (keep release APKs if needed)
+# Uncomment to exclude all APKs:
+# *.apk
+
+# Keep specific documentation
+!README.md
+!LICENSE
+!*.md
+
